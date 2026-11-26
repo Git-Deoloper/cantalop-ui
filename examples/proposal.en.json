@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "studioName": "Juniper Studio",
+  "clientName": "Bloom Coffee",
+  "clientEmail": "hello@example.com",
+  "title": "A fresh presence for Bloom.",
+  "issuedDate": "2026-11-26",
+  "validUntil": "2026-12-10",
+  "currency": "USD",
+  "summary": "A thoughtful digital home for a coffee brand that brings people together. Clear stories, warm details, and an effortless experience on every screen.",
+  "scope": "Discovery workshop & creative direction\nResponsive website design · 5 key pages\nAccessible component system & developer handoff",
+  "timeline": "Week 01 · Discover & align\nWeeks 02–03 · Design & refine\nWeek 04 · Deliver & hand over",
+  "notes": "Includes two rounds of feedback. Copywriting, hosting and third-party subscriptions are outside this scope. All company names and project details in this example are fictional.",
+  "items": [
+    {
+      "id": "discovery",
+      "description": "Discovery & creative direction",
+      "quantity": "1",
+      "unitPrice": "600.00"
+    },
+    {
+      "id": "design",
+      "description": "Website design & component system",
+      "quantity": "1",
+      "unitPrice": "1800.00"
+    },
+    {
+      "id": "handoff",
+      "description": "Developer handoff & support",
+      "quantity": "4",
+      "unitPrice": "75.00"
+    }
+  ],
+  "discountPercent": "0",
+  "taxPercent": "0",
+  "depositPercent": "30"
+}

@@ -1,0 +1,47 @@
+:root, [data-theme='stone'] {
+  --font-body: 'Avenir Next', Avenir, 'Segoe UI', Tahoma, Arial, sans-serif;
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --page: #f5f3ec;
+  --surface: #fffefb;
+  --input: #fffefb;
+  --ink: #29342e;
+  --ink-soft: #45554b;
+  --muted: #6b726a;
+  --accent: #a64e2e;
+  --accent-hover: #874025;
+  --on-accent: #fffaf6;
+  --focus: #a64e2e;
+  --line: #e3e4dc;
+  --line-strong: #d3d6cc;
+  --soft: #eeeee7;
+  --tint: #fafaf6;
+  --preview-bg: #eeeee7;
+  --error: #a5352b;
+  --error-soft: #fff0ec;
+  --success: #3e6449;
+  --success-soft: #edf4e9;
+  color-scheme: light;
+}
+
+[data-theme='midnight'] {
+  --page: #1d2421;
+  --surface: #252e29;
+  --input: #202923;
+  --ink: #e9ece4;
+  --ink-soft: #c5d1c3;
+  --muted: #a6b3a6;
+  --accent: #eda783;
+  --accent-hover: #f4bb9d;
+  --on-accent: #32251e;
+  --focus: #eda783;
+  --line: #37443b;
+  --line-strong: #4b5a4d;
+  --soft: #344136;
+  --tint: #232c26;
+  --preview-bg: #19211c;
+  --error: #ffb4a8;
+  --error-soft: #432b26;
+  --success: #b2d6a4;
+  --success-soft: #2c3d2e;
+  color-scheme: dark;
+}
