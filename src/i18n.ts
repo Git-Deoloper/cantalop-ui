@@ -1,7 +1,7 @@
 import type { Locale } from './model'
 
 const en = {
-  gallery: 'The flow collection', openSource: 'Open source by CantalopApps',
+  gallery: 'The flow collection', openSource: 'Open source by Git-Deoloper',
   headline: 'Complete flows.\nConsidered details.',
   intro: 'Useful interfaces, with the awkward states included. Start with a proposal that feels as thoughtful as your work.',
   flowNumber: 'FLOW 01', proposalBuilder: 'The proposal studio',
@@ -40,13 +40,13 @@ const en = {
   featureTwo: 'Every important state', featureTwoText: 'Editable fields, clear validation, and useful import errors.',
   featureThree: 'Yours to build on', featureThreeText: 'Reusable React components, exact money arithmetic, and portable JSON.',
   useFlow: 'Use this flow', source: 'View source on GitHub', docs: 'Read the integration guide',
-  footer: 'Made with care by CantalopApps.', privacy: 'Proposal data stays in this tab. Export JSON before closing; changes are not saved automatically.',
+  footer: 'Made with care by Git-Deoloper.', privacy: 'Proposal data stays in this tab. Export JSON before closing; changes are not saved automatically.',
   language: 'Language', theme: 'Theme', stone: 'Stone', midnight: 'Midnight',
   noPayment: 'This document does not collect payments or signatures.',
 }
 
 const ar: Record<keyof typeof en, string> = {
-  gallery: 'مجموعة التجارب', openSource: 'مفتوح المصدر من CantalopApps',
+  gallery: 'مجموعة التجارب', openSource: 'مفتوح المصدر من Git-Deoloper',
   headline: 'تجارب متكاملة.\nتفاصيل مدروسة.',
   intro: 'واجهات عملية تشمل الحالات الصعبة أيضًا. ابدأ بعرض مشروع يعكس عنايتك بعملك.',
   flowNumber: 'التجربة ٠١', proposalBuilder: 'استوديو عروض المشاريع',
@@ -85,7 +85,7 @@ const ar: Record<keyof typeof en, string> = {
   featureTwo: 'الحالات المهمة', featureTwoText: 'حقول قابلة للتحرير وتحقق واضح ورسائل استيراد مفيدة.',
   featureThree: 'متاح لتبني عليه', featureThreeText: 'مكونات React قابلة لإعادة الاستخدام وحسابات دقيقة وملفات JSON قابلة للنقل.',
   useFlow: 'استخدم هذه التجربة', source: 'المصدر على GitHub', docs: 'دليل الدمج',
-  footer: 'صُنع بعناية بواسطة CantalopApps.', privacy: 'تبقى بيانات العرض في هذه الصفحة. صدّر JSON قبل إغلاقها؛ لا تُحفظ التغييرات تلقائيًا.',
+  footer: 'صُنع بعناية بواسطة Git-Deoloper.', privacy: 'تبقى بيانات العرض في هذه الصفحة. صدّر JSON قبل إغلاقها؛ لا تُحفظ التغييرات تلقائيًا.',
   language: 'اللغة', theme: 'المظهر', stone: 'حجري', midnight: 'منتصف الليل',
   noPayment: 'هذا المستند لا يجمع مدفوعات أو توقيعات.',
 }
